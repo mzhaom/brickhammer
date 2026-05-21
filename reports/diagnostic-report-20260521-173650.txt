@@ -1,0 +1,117 @@
+
+╔═══════════════════════════════════════════════════════════════╗
+║     BRICKHAMMER ENVIRONMENT DIAGNOSTIC TOOL                   ║
+║     OS, Network, and Kubernetes Environment Checker           ║
+╚═══════════════════════════════════════════════════════════════╝
+
+Started at: Thu May 21 17:36:50 UTC 2026
+Running as: root@vm
+
+═══════════════════════════════════════════════════════════════
+  OS INFORMATION
+═══════════════════════════════════════════════════════════════
+
+
+--- Basic OS Info ---
+
+  Hostname: vm
+  Kernel: 6.18.5
+  Architecture: x86_64
+  OS Type: Linux
+
+--- Distribution Info ---
+
+  PRETTY_NAME="Ubuntu 24.04.4 LTS"
+  NAME="Ubuntu"
+  VERSION="24.04.4 LTS (Noble Numbat)"
+  ID=ubuntu
+
+--- System Resources ---
+
+  CPUs: 4
+  Total Memory: 16080 MB
+  Available Memory: 15592 MB
+  Disk Usage:
+  Root filesystem: 7.1G used / 252G total (20% used)
+
+--- Process Info ---
+
+  Current User: root
+  User ID: 0
+  Group ID: 0
+  Groups: root
+  Shell: /bin/bash
+  PID: 1868
+  PPID: 1511
+
+--- Environment Variables (Selected) ---
+
+  HOME=/root
+  PATH=/root/.local/bin:/root/.cargo/bin:/usr/local/go/bin:/opt/node22/bin:/opt/maven/bin:/opt/gradle/bin:/opt/rbenv/bin:/root/.bun/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+  PWD=/home/user/brickhammer
+  TERM=linux
+  SHELL=/bin/bash
+
+═══════════════════════════════════════════════════════════════
+  NETWORK INFORMATION
+═══════════════════════════════════════════════════════════════
+
+
+--- Network Interfaces ---
+
+⚠ Neither 'ip' nor 'ifconfig' available
+
+--- Routing Table ---
+
+⚠ Neither 'ip route' nor 'route' available
+
+--- DNS Configuration ---
+
+  nameserver 8.8.8.8
+
+--- Hostname Resolution ---
+
+  Hostname: vm
+  FQDN: vm
+  /etc/hosts entries:
+    127.0.0.1 localhost
+    127.0.0.1 vm
+
+--- Network Connectivity Tests ---
+
+✓ DNS resolution: Working (google.com resolved)
+✓ Internet connectivity: Working (HTTPS)
+
+--- Listening Ports ---
+
+⚠ Neither 'ss' nor 'netstat' available
+
+═══════════════════════════════════════════════════════════════
+  CONTAINER/VIRTUALIZATION DETECTION
+═══════════════════════════════════════════════════════════════
+
+
+--- Container Detection ---
+
+  No container environment detected - likely running on host
+
+--- Virtualization Detection ---
+
+  Virtualization type: docker
+
+═══════════════════════════════════════════════════════════════
+  KUBERNETES ENVIRONMENT
+═══════════════════════════════════════════════════════════════
+
+⚠ Not running in Kubernetes - skipping K8s checks
+
+═══════════════════════════════════════════════════════════════
+  DIAGNOSTIC SUMMARY
+═══════════════════════════════════════════════════════════════
+
+Hostname:       vm
+Kernel:         6.18.5
+Architecture:   x86_64
+Container:      No (running on host)
+
+  Diagnostic completed at: Thu May 21 17:36:50 UTC 2026
